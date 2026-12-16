@@ -1,0 +1,80 @@
+@font-face {
+  font-family: 'HARBER';
+  src: url('../assets/fonts/harber-trial-regular.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Body Grotesque';
+  src: url('../assets/fonts/body-grotesque-bold-trial.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-subtitle: 'HARBER', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-title: 'Body Grotesque', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --section-heading-size: clamp(1.5rem, 3vw, 2.5rem);
+  --section-subheading-size: clamp(0.8rem, 1.35vw, 1.1rem);
+  color: #111;
+  background: #fff;
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  font-family: var(--font-body);
+  letter-spacing: -0.025em;
+}
+
+.page-header,
+.page-section {
+  width: clamp(76%, 50% + 18rem, 92%);
+  max-width: 70rem;
+  margin-inline: auto;
+}
+
+.page-section {
+  padding-block: 4rem;
+}
+
+.page-section h2 {
+  font-size: var(--section-heading-size);
+}
+
+.page-section h3 {
+  font-family: var(--font-subtitle);
+  font-size: var(--section-subheading-size);
+  font-weight: 400;
+  text-indent: 0.08em;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-family: var(--font-subtitle);
+  font-weight: 400;
+}

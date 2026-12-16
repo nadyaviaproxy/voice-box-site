@@ -1,0 +1,191 @@
+---
+const performanceDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+
+const player = new URL('https://w.soundcloud.com/player/');
+player.search = new URLSearchParams({
+  url: 'https://api.soundcloud.com/tracks/2457466740',
+  secret_token: 's-B58jpGRrDF0',
+  color: '#111111',
+  auto_play: 'false',
+  show_comments: 'false',
+  show_related: 'false',
+  visual: 'false',
+}).toString();
+
+const videos = [
+  {
+    id: 'demo',
+    title: 'Demo',
+    youtubeId: 'Rz5RHyM0Jlc',
+    credit: 'Ryan Lodge',
+    caption: 'How to play Voice Box',
+  },
+  {
+    id: 'solo',
+    title: 'Solo',
+    youtubeId: '6s5trPu3GdA',
+    caption: 'A solo rehearsal exploring how Voice Box responds to touch and feels to play.',
+    date: '2026-11-28',
+    credit: 'Nadezhda Khalid',
+  },
+  {
+    id: 'livecoding',
+    title: 'Livecoding',
+    youtubeId: 'VpVOx8yUqEo',
+    caption:
+      'Playing Voice Box alongside a live coding performance at Not For Sale Gallery, Hackney Wick.',
+    date: '2026-12-03',
+    credit: 'Nadezhda Khalid',
+  },
+  {
+    id: 'group',
+    title: 'Group',
+    youtubeId: 'rTdl0IuCjfA',
+    credit: 'Geetha Bommireddy',
+    thumbnailCredit: 'Amias Hanley',
+    caption:
+      'Performing with Hugo Ongetta-Dagnoni and Nicolas Arellano Guzman at the IDMT concert.',
+    date: '2026-12-08',
+    reading: './concert-text/',
+  },
+];
+---
+
+<section class="page-section performances" aria-labelledby="performance-title">
+  <h2 id="performance-title">Demos and Performance</h2>
+  <div class="video-grid">
+    {videos.map(({ id, title, youtubeId, caption, credit, thumbnailCredit, date, reading }) => (
+      <div>
+        <h3 id={id}>{title}</h3>
+        <figure aria-labelledby={id}>
+          <iframe
+            class="media"
+            src={`https://www.youtube-nocookie.com/embed/${youtubeId}`}
+            title={`Voice Box — ${title}`}
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+          ></iframe>
+          <figcaption>
+            {caption}
+            {date && <time datetime={date}>{performanceDate.format(new Date(date))}</time>}
+            {credit && <span class="credit">Video by {credit}</span>}
+            {thumbnailCredit && <span class="credit">Thumbnail photo by {thumbnailCredit}</span>}
+            {reading && (
+              <a href={reading} target="_blank" rel="noopener noreferrer">
+                Read the performance text
+              </a>
+            )}
+          </figcaption>
+        </figure>
+      </div>
+    ))}
+  </div>
+
+  <div class="podcast">
+    <h3 id="podcast">Podcast</h3>
+    <iframe
+      src={player.href}
+      title="Voice Box podcast on SoundCloud"
+      loading="lazy"
+      height="166"
+      allow="encrypted-media"
+      referrerpolicy="no-referrer"
+    ></iframe>
+    <a
+      href="https://on.soundcloud.com/wp3CNWpTTJOtbt93tf"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Listen on SoundCloud
+    </a>
+    <span class="credit">
+      With{' '}
+      <a href="https://soundcloud.com/estella-950269467" target="_blank" rel="noopener noreferrer">
+        Estella Hurlock and Catalina Basso
+      </a>
+    </span>
+  </div>
+</section>
+
+<style>
+  .performances {
+    padding-top: 3rem;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    line-height: 1;
+  }
+
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem clamp(1.25rem, 3vw, 2.5rem);
+    padding-top: 0.5rem;
+  }
+
+  h3 {
+    margin: 0 0 1rem;
+    line-height: 1;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  .media {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border: 0;
+  }
+
+  .podcast {
+    margin-top: 2.25rem;
+  }
+
+  .podcast iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+    margin-bottom: 0.65rem;
+  }
+
+  figcaption {
+    margin-top: 0.65rem;
+  }
+
+  figcaption,
+  .podcast {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  time,
+  .credit {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.875rem;
+    color: #555;
+  }
+
+  a {
+    display: inline-block;
+    color: inherit;
+    text-underline-offset: 0.15em;
+  }
+
+  time ~ a {
+    margin-top: 0.5rem;
+  }
+
+  @media (max-width: 48rem) {
+    .video-grid {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 2rem;
+    }
+  }
+</style>

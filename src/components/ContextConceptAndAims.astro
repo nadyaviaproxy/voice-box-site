@@ -1,0 +1,104 @@
+<section class="page-section context-concept-aims" aria-labelledby="context-concept-aims-title">
+  <h2 id="context-concept-aims-title">CONTEXT, CONCEPT AND AIMS</h2>
+  <p class="body-copy">
+    Whilst a pianist feels the resistance of the keys and a guitarist the vibration of the strings,
+    a singer feels their voice resonate within their own body. Live coding gives me a way to play my
+    voice independently of that sensation. I write and edit code in Strudel to rearrange recordings
+    of my singing as they play. By changing the order and timing of the samples, I can hear myself
+    sing a phrase I’ve never sung.
+  </p>
+  <p class="body-copy">
+    In Addae and Masuelli’s <em>VocalCords</em> (2024), the resistance of the cords shaped how the
+    performer sang. In <em>Moon via Spirit</em> (2019), Lauren Hayes used a controller to set the
+    pace of playback as FluCoMa organised fragments of her voice. What I lacked in my live coding
+    setup was a way to capture a phrase as I sang it and control both the selection and timing of
+    individual sounds by touch. I wanted to keep playing one recording whilst singing the next
+    phrase.
+  </p>
+  <div class="live-coding">
+    <p class="body-copy">
+      Named after the colloquial term for the larynx, Voice Box began as an exploration of the voice
+      as an out-of-body instrument. In my live coding performance <em>//comment</em>, I addressed my
+      computer through comments it ignored but the audience could read. Donna Haraway’s{' '}
+      <em>A Cyborg Manifesto</em> led me to consider how the computer and I might shape a voice
+      together.
+    </p>
+    <figure>
+      <img
+        src="./images/live-coding-mati-granica.jpg"
+        width="1200"
+        height="1195"
+        loading="lazy"
+        alt="Nadezhda at a laptop, silhouetted against a projection during a live coding performance."
+      />
+      <figcaption>Live coding performance. Photo by Mati Granica.</figcaption>
+    </figure>
+    <p class="body-copy">
+      Reading Rosa Menkman and Alex Borkowski prompted me to break speech into fragments and listen
+      for what remained recognisable once the words lost their meaning. Hearing a neural voice
+      alongside human singers on Holly Herndon’s <em>PROTO</em> (2019) made me curious about
+      blending the two within a single syllable.
+    </p>
+    <p class="body-copy">
+      Three aims emerged. I wanted to play my voice independently of the act of singing, to design a
+      tactile interface around the gestures of live coding and to explore how moving between my
+      live, recorded and neurally reconstructed voices might affect my sense of identity and agency
+      as a performer.
+    </p>
+  </div>
+</section>
+
+<style>
+  h2 {
+    margin: 0;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+  .body-copy {
+    margin: 1rem 0 0;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .live-coding {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 41%;
+    gap: 1rem clamp(1.5rem, 3vw, 2.5rem);
+    align-items: start;
+    margin-top: 1rem;
+  }
+
+  .live-coding .body-copy {
+    margin: 0;
+  }
+
+  figure {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 0.65rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  @media (max-width: 42rem) {
+    .live-coding {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    figure {
+      grid-area: auto;
+      width: min(100%, 26rem);
+      justify-self: center;
+    }
+  }
+</style>

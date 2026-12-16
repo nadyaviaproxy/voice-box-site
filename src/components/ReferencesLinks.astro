@@ -1,0 +1,239 @@
+---
+import ExternalLink from './ExternalLink.astro';
+---
+
+<section class="page-section references-links" aria-labelledby="references-links-title">
+  <h2 id="references-links-title">References + Links</h2>
+  <div class="reference-groups">
+    <section aria-labelledby="software-title">
+      <h3 id="software-title">Software and packages</h3>
+      <ul>
+        <li>
+          <ExternalLink href="https://cycling74.com/products/max-9">Max 9</ExternalLink> by Cycling
+          ’74 for audio processing and the performance interface.
+        </li>
+        <li>
+          <ExternalLink href="https://learn.flucoma.org/">FluCoMa</ExternalLink> (Fluid Corpus
+          Manipulation) for onset slicing, spectral analysis and nearest-neighbour searches. The
+          earlier synth pad prototype also used pitch estimation.
+        </li>
+        <li>
+          <ExternalLink href="https://github.com/rconstanzo/data-knot">Data Knot</ExternalLink> by
+          Rodrigo Constanzo [Max package, <code>dk.concatplayer~</code>].
+        </li>
+        <li>
+          <ExternalLink href="https://github.com/jasper-zheng/neural_tilde">
+            <code>neural_tilde</code>
+          </ExternalLink>{' '}
+          by Shuoyang Zheng [Max package, <code>neural.live~</code>].
+        </li>
+        <li>
+          <ExternalLink href="https://docs.cycling74.com/userguide/abl/">
+            Ableton DSP for Max
+          </ExternalLink>
+          [Max package, <code>abl.device.reverb~</code>].
+        </li>
+        <li>
+          <ExternalLink href="https://strudel.cc/learn/input-output/">Strudel</ExternalLink> for
+          live coding and MIDI clock synchronisation.
+        </li>
+        <li>
+          <ExternalLink href="https://www.apple.com/logic-pro/">Logic Pro</ExternalLink> by Apple
+          for preparing the vocal samples.
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="model-title">
+      <h3 id="model-title">Voice model and training data</h3>
+      <ul>
+        <li>
+          <ExternalLink href="https://huggingface.co/shuoyang-zheng/jaspers-rave-models">
+            GTSinger RAVE model
+          </ExternalLink>{' '}
+          (<code>gtsinger_b2048_r44100_z16_noncausal</code>), © 2025 Shuoyang Jasper Zheng. Used
+          unmodified under{' '}
+          <ExternalLink href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+            CC BY-NC-SA 4.0.
+          </ExternalLink>
+        </li>
+        <li>
+          Caillon, A., &amp; Esling, P. (2021).{' '}
+          <ExternalLink href="https://doi.org/10.48550/arXiv.2111.05011">
+            “RAVE: A variational autoencoder for fast and high-quality neural audio synthesis.”
+          </ExternalLink>{' '}
+          <em>arXiv:2111.05011.</em>
+        </li>
+        <li>
+          Zhang, Y., et al. (2024).{' '}
+          <ExternalLink href="https://arxiv.org/abs/2409.13832">
+            “GTSinger: A Global Multi-Technique Singing Corpus with Realistic Music Scores for All
+            Singing Tasks.”
+          </ExternalLink>{' '}
+          NeurIPS 2024.
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="hardware-credit-title">
+      <h3 id="hardware-credit-title">Hardware and fabrication</h3>
+      <ul>
+        <li>
+          Arduino Nano with a four-wire resistive touch panel, a TSC2007 touch controller and two
+          SoftPot membrane potentiometers by Spectra Symbol.
+        </li>
+        <li>
+          <ExternalLink href="https://github.com/adafruit/Adafruit_TSC2007">
+            Adafruit TSC2007
+          </ExternalLink>{' '}
+          (v1.1.2) by Limor Fried for Adafruit Industries, with{' '}
+          <ExternalLink href="https://github.com/adafruit/Adafruit_BusIO">
+            Adafruit BusIO
+          </ExternalLink>{' '}
+          (v1.17.4) by Adafruit Industries.
+        </li>
+        <li>
+          <ExternalLink href="https://www.autodesk.com/products/fusion-360/overview">
+            Autodesk Fusion
+          </ExternalLink>{' '}
+          for the enclosure model and{' '}
+          <ExternalLink href="https://inkscape.org/">Inkscape</ExternalLink> for the laser-cutting
+          files.
+        </li>
+        <li>
+          <ExternalLink href="https://www.makercase.com/about">MakerCase</ExternalLink> by Jon
+          Hollander. Interlocking box layout adapted for a hinged lid.
+        </li>
+        <li>
+          HD_Creator (2021).{' '}
+          <ExternalLink href="https://www.printables.com/model/102714-arduino-nano-holder">
+            Arduino Nano holder
+          </ExternalLink>{' '}
+          [3D model]. Printables.{' '}
+          <ExternalLink href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</ExternalLink>
+          .
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="research-title">
+      <h3 id="research-title">Research and artistic references</h3>
+      <ul>
+        <li>
+          Addae, M., &amp; Masuelli, N. (2024).{' '}
+          <ExternalLink href="https://nime.org/proc/nime2024_82/">
+            “VocalCords: Exploring Tactile Interaction and Performance with the Singing Voice.”
+          </ExternalLink>{' '}
+          Proceedings of the International Conference on New Interfaces for Musical Expression,
+          560–567.
+        </li>
+        <li>
+          Borkowski, A. (2023).{' '}
+          <ExternalLink href="https://doi.org/10.1525/aft.2023.50.2.129">
+            “Vocal Aesthetics, AI Imaginaries: Reconfiguring Smart Interfaces.”
+          </ExternalLink>{' '}
+          <em>Afterimage</em>, 50(2), 129–149. The concert reading uses the{' '}
+          <ExternalLink href="https://www.highpitchmagazine.com/issues/issue-01/alex-borkowski-vocal-aesthetics-ai-imaginaries-reconfiguring-smart-interfaces">
+            <em>High Pitch Magazine</em> edition
+          </ExternalLink>{' '}
+          (2024), issue 01, “Invisible Voices and Speaking Machines”.
+        </li>
+        <li>
+          Haraway, D. J. (1991). “A Cyborg Manifesto.” In{' '}
+          <ExternalLink href="https://www.routledge.com/Simians-Cyborgs-and-Women-The-Reinvention-of-Nature/Haraway/p/book/9780203873106">
+            <em>Simians, Cyborgs, and Women: The Reinvention of Nature</em>
+          </ExternalLink>{' '}
+          (pp. 149–181). Routledge.
+        </li>
+        <li>
+          Hart, J.{' '}
+          <ExternalLink href="https://learn.flucoma.org/explore/hayes/">
+            “Event Detection and Improvisation.”
+          </ExternalLink>{' '}
+          <em>Learn FluCoMa</em>. An account of Lauren Sarah Hayes’s use of live sampling in{' '}
+          <em>Moon via Spirit</em>.
+        </li>
+        <li>
+          Hayes, L. S. (2019).{' '}
+          <ExternalLink href="https://hcmf.co.uk/wp-content/uploads/hcmf-brochure-2019.pdf#page=36">
+            Moon via Spirit
+          </ExternalLink>{' '}
+          [live performance]. Huddersfield Contemporary Music Festival.
+        </li>
+        <li>
+          Herndon, H. (2019).{' '}
+          <ExternalLink href="https://hollyherndon.ffm.to/proto">
+            <em>PROTO</em>
+          </ExternalLink>{' '}
+          [album]. 4AD.
+        </li>
+        <li>
+          Khalid, N. (2026). <em>//comment</em> [live coding performance].
+        </li>
+        <li>
+          Menkman, R. (2011).{' '}
+          <ExternalLink href="https://networkcultures.org/_uploads/NN%234_RosaMenkman.pdf#page=12">
+            “Glitch Studies Manifesto.”
+          </ExternalLink>{' '}
+          In{' '}
+          <ExternalLink href="https://networkcultures.org/blog/publication/no-04-the-glitch-momentum-rosa-menkman/">
+            <em>The Glitch Moment(um)</em>
+          </ExternalLink>
+          . Network Notebooks 04. Institute of Network Cultures.
+        </li>
+        <li>
+          Patel, A. D., &amp; Richards, J. (2020).{' '}
+          <ExternalLink href="https://nime.org/proceedings/2020/nime2020_paper87.pdf">
+            “Pop-up for Collaborative Music-making.”
+          </ExternalLink>{' '}
+          Proceedings of the International Conference on New Interfaces for Musical Expression.
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="site-title">
+      <h3 id="site-title">Website font credits</h3>
+      <ul>
+        <li>
+          Body Grotesque by Cosimo Lorenzo Pancini for{' '}
+          <ExternalLink href="https://www.zetafonts.com/">Zetafonts</ExternalLink> and HARBER by{' '}
+          <ExternalLink href="https://www.bb-bureau.fr/">Benoît Bodhuin</ExternalLink>.
+        </li>
+      </ul>
+    </section>
+  </div>
+</section>
+
+<style>
+  h2 {
+    margin: 0;
+    line-height: 1;
+  }
+
+  .reference-groups {
+    display: grid;
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+    overflow-wrap: anywhere;
+  }
+
+  .references-links h3 {
+    margin: 0 0 0.75rem;
+    font: 700 1rem/1.5 var(--font-body);
+    text-indent: 0;
+  }
+
+  ul {
+    display: grid;
+    gap: 0.8rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.5;
+  }
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.92em;
+  }
+</style>

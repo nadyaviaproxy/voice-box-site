@@ -1,0 +1,366 @@
+<section class="page-section design-process" aria-labelledby="design-process-title">
+  <h2 id="design-process-title">DESIGN PROCESS</h2>
+  <h3 class="design-inspiration-subtitle">DESIGN INSPIRATION</h3>
+  <p>
+    When I live code, I project my screen so the audience can watch me edit a pattern and listen for
+    the effect of each change. What falls outside the projection is the movement of my hands. This
+    photograph I took at Algorhythms reminded me how I rest my palm beside the trackpad. I left
+    space below the switches on Voice Box so I could move between them and the touch panel without
+    lifting my palm.
+  </p>
+
+  <figure class="live-coding-photo">
+    <img
+      src="./images/live-coding-june-2026.jpg"
+      width="2328"
+      height="1494"
+      loading="lazy"
+      alt="Close-up of two live coders’ hands at their laptops, with a keyboard and trackpad in the foreground."
+    />
+    <figcaption>Algorhythms, June 2026. Photograph by Nadezhda Khalid.</figcaption>
+  </figure>
+
+  <p>
+    In a paper for New Interfaces for Musical Expression (NIME), Amit D. Patel and John Richards
+    describe turning an empty shop into a public workshop where they built and played instruments at
+    the same bench. Working in public makes even the provisional decisions part of a performance.
+    When I live code, for instance, the audience hears the patterns I try out and discard. I
+    wondered how much of the process of building Voice Box would still be apparent on stage. Drawing
+    on Framework’s translucent laptop bezel and Nothing’s clear headphone panels, I used transparent
+    acrylic to expose my wiring and solder joints. Much of the DIY aesthetic of Voice Box comes from
+    details I hadn’t planned, like the angle at which the stiff wires hold the board. The case
+    reveals more about how I built the instrument than how I play it.
+  </p>
+
+  <div class="inspiration-grid">
+    <figure>
+      <img
+        src="./images/framework-bezel.jpg"
+        width="1920"
+        height="1401"
+        loading="lazy"
+        alt="Framework Laptop 13 with its keyboard and translucent screen surround removed, exposing the internal components."
+      />
+      <figcaption>
+        Framework Laptop 13 with translucent bezel.{' '}
+        <a
+          href="https://community.frame.work/t/introducing-the-framework-laptop-13-powered-by-amd-ryzen-ai-300-series/65007"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Image by Framework
+        </a>
+      </figcaption>
+    </figure>
+    <figure>
+      <img
+        src="./images/nothing-headphone-1.jpg"
+        width="4096"
+        height="2305"
+        loading="lazy"
+        alt="White over-ear headphones with a clear panel covering the outer face of the nearest earcup."
+      />
+      <figcaption>
+        Headphone (1) with clear earcup panels.{' '}
+        <a
+          href="https://nothing.tech/products/headphone-1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Image by Nothing
+        </a>
+      </figcaption>
+    </figure>
+  </div>
+
+  <h3 id="prototyping-and-hardware" class="subtitle hardware-subtitle">
+    PROTOTYPING AND HARDWARE
+  </h3>
+  <h4 id="the-board">The board</h4>
+  <p>
+    Several components that I’d tested individually on the breadboard began responding
+    intermittently once I’d soldered the circuit. I used a multimeter to locate the faulty
+    connections and restored continuity by resoldering the affected joints.
+  </p>
+
+  <div class="circuit-grid">
+    <figure>
+      <img
+        src="./images/breadboard-test.jpg"
+        width="1140"
+        height="1108"
+        loading="lazy"
+        alt="A SoftPot strip held above the breadboard, with the touch panel and second strip connected by jumper wires."
+      />
+      <figcaption>Testing the touch panel and SoftPot sliders on a breadboard.</figcaption>
+    </figure>
+    <figure>
+      <div class="board-frame" data-rotate>
+        <img
+          src="./images/soldering-progress.jpg"
+          width="960"
+          height="1280"
+          loading="lazy"
+          alt="A blue circuit board held over a cutting mat, with jumper wires and two resistors in place."
+        />
+      </div>
+      <figcaption>Partway through soldering the circuit.</figcaption>
+    </figure>
+  </div>
+
+  <h4 id="the-box">The box</h4>
+  <p>I used Autodesk Fusion to visualise the box.</p>
+  <div class="hardware-grid">
+    <figure class="prototype-figure">
+      <div class="prototype-frame">
+        <img
+          class="prototype-image"
+          src="./images/box%20prototype.png"
+          alt="CAD model with a touch panel and two switches above a flat palm rest on the left and two vertical sliders on the right."
+        />
+      </div>
+      <figcaption>Three-dimensional CAD view of the assembled box prototype.</figcaption>
+    </figure>
+    <figure>
+      <img
+        src="./images/CAD-01-top-panel-two-part-light.png"
+        alt="Dimensioned CAD drawing of the three-millimetre top panel with engraved placement outlines"
+      />
+      <figcaption>
+        Top panel CAD drawing showing engraved positions for the touch panel and sliders, with
+        openings for the switches and wires.
+      </figcaption>
+    </figure>
+    <figure>
+      <img
+        class="container-cad"
+        src="./images/CAD-03-bottom-container.png"
+        alt="Dimensioned CAD drawing of the instrument's bottom container"
+      />
+      <figcaption>
+        Bottom container CAD drawing showing the enclosure dimensions and internal Nano holder.
+      </figcaption>
+    </figure>
+  </div>
+
+  <figure class="build-detail">
+    <a href="./images/box-layout-interlocking.svg">
+      <img
+        src="./images/box-layout-interlocking.svg"
+        width="410"
+        height="180"
+        loading="lazy"
+        alt="Revised laser-cut layout with interlocking joints along the base and corners and straight upper edges."
+      />
+    </a>
+    <figcaption>The container for laser cutting.</figcaption>
+  </figure>
+
+  <h3 class="finished-box-subtitle">FINISHED BOX</h3>
+  <div class="finished-box-grid">
+    <figure>
+      <img
+        src="./images/finished-box-overview.jpg"
+        alt="The assembled acrylic box connected to a computer during testing"
+      />
+      <figcaption>The assembled box connected to the computer during testing.</figcaption>
+    </figure>
+    <figure>
+      <img
+        src="./images/finished-box-interior.jpg"
+        alt="Close view of the electronics and wiring inside the acrylic box"
+      />
+      <figcaption>Electronics and wiring arranged inside the acrylic enclosure.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+  h2,
+  h3 {
+    margin: 0;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  h3 {
+    margin-top: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  h4 {
+    margin: 0 0 0.5rem;
+    font: 700 1rem/1.3 var(--font-body);
+  }
+
+  p {
+    line-height: 1.5;
+    margin: 0 0 2rem;
+  }
+
+  .live-coding-photo {
+    width: min(100%, 48rem);
+    margin: 0 auto 2rem;
+  }
+
+  .live-coding-photo img {
+    aspect-ratio: auto;
+    height: auto;
+  }
+
+  .inspiration-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    width: min(100%, 48rem);
+    margin: 0 auto 3rem;
+  }
+
+  .inspiration-grid img {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background: #f3f3f3;
+  }
+
+  figcaption a {
+    display: inline-block;
+    color: inherit;
+  }
+
+  .circuit-grid {
+    display: grid;
+    column-gap: clamp(1.5rem, 4vw, 3rem);
+    row-gap: 1.25rem;
+    margin: 0 auto 2rem;
+    width: min(100%, 64rem);
+    /* Match the height of the breadboard and rotated circuit photos. */
+    grid-template-columns: minmax(0, 855fr) minmax(0, 1108fr);
+  }
+
+  .board-frame {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+
+  .board-frame img {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 75%;
+    transform-origin: top left;
+    transform: rotate(90deg);
+  }
+
+  .build-detail {
+    width: min(100%, 34rem);
+    margin-inline: auto;
+  }
+
+  .build-detail a {
+    display: block;
+  }
+
+  .hardware-grid,
+  .finished-box-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    width: min(100%, 70rem);
+    margin-inline: auto;
+  }
+
+  .hardware-grid {
+    margin-bottom: 3rem;
+  }
+
+  .finished-box-subtitle {
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  .prototype-figure {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 42rem);
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .circuit-grid img,
+  .build-detail img {
+    aspect-ratio: auto;
+    height: auto;
+  }
+
+  /* Hide the Fusion floor grid, keeping the enclosure and the 170 mm dimension line. */
+  :global(.container-cad) {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% 89%,
+      91.6% 89%,
+      91.6% 96.2%,
+      92% 96.2%,
+      92% 96.45%,
+      91% 96.45%,
+      91% 96.2%,
+      91.4% 96.2%,
+      91.4% 89%,
+      88.75% 89%,
+      88.75% 95.55%,
+      88.3% 96.35%,
+      11.25% 96.22%,
+      11.25% 89%,
+      0 89%
+    );
+  }
+
+  .prototype-figure figcaption {
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .prototype-frame {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+
+  .prototype-image {
+    transform: scale(1.22);
+  }
+
+  figcaption {
+    margin-top: 0.65rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  @media (max-width: 640px) {
+    .inspiration-grid {
+      max-width: 23rem;
+    }
+    .inspiration-grid,
+    .hardware-grid,
+    .finished-box-grid,
+    .circuit-grid {
+      grid-template-columns: 1fr;
+    }
+    .prototype-figure {
+      grid-column: auto;
+      width: 100%;
+    }
+  }
+</style>

@@ -1,0 +1,251 @@
+---
+import { faGithub } from '@fortawesome/free-brands-svg-icons';
+---
+
+<header class="cover">
+  <div class="page-header">
+    <div class="heading">
+      <p class="course">
+        Interactive Digital
+        <br />
+        Multimedia Techniques
+      </p>
+      <h1>Voice Box</h1>
+    </div>
+    <div class="intro">
+      <p>
+        Voice Box is a digital musical instrument for recording and manipulating live vocals in real
+        time. The Max patch uses FluCoMa to divide each phrase into fragments and arrange them on a
+        two-dimensional timbre map according to their spectral centroid and flatness.
+      </p>
+      <div class="downloads">
+        <a
+          href="https://github.com/nadyaviaproxy/voice-box/releases/latest"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg
+            viewBox={`0 0 ${faGithub.icon[0]} ${faGithub.icon[1]}`}
+            width="22"
+            height="22"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <metadata>
+              GitHub icon from Font Awesome Free by Fonticons, Inc.
+              (https://fontawesome.com/icons/github), CC BY 4.0
+              (https://creativecommons.org/licenses/by/4.0/).
+            </metadata>
+            <path d={faGithub.icon[4]} />
+          </svg>
+          GitHub Release
+        </a>
+        <a href="./voice-box-report.pdf" download>
+          <svg
+            viewBox="0 0 22 22"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path d="M4 1.8H13L18 6.8V20.2H4Z M13 2V7H18 M7 11H15 M7 14H15 M7 17H12" />
+          </svg>
+          Technical documentation
+        </a>
+      </div>
+    </div>
+    <div class="photo">
+      <p class="author">Nadezhda Khalid</p>
+      <img
+        src="./images/voice-box-1500.webp"
+        srcset="
+          ./images/voice-box-600.webp   600w,
+          ./images/voice-box-900.webp   900w,
+          ./images/voice-box-1500.webp 1500w,
+          ./images/voice-box-2250.webp 2250w
+        "
+        sizes="(max-width: 736px) 76vw, (max-width: 1470px) 38vw, 495px"
+        alt="Voice Box seen from above, with the touch panel, switches, sliders and wiring visible through the clear acrylic case."
+        width="1500"
+        height="1000"
+        fetchpriority="high"
+        decoding="sync"
+      />
+    </div>
+  </div>
+</header>
+
+<style>
+  .cover {
+    background: #fff;
+    color: #111;
+    border-bottom: 1px solid;
+  }
+
+  .page-header {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    grid-template-areas:
+      'heading photo'
+      'intro photo';
+    align-content: center;
+    column-gap: 5%;
+    row-gap: clamp(1.25rem, 3.5vh, 2.5rem);
+    min-height: calc(100svh - 1px);
+    padding-block: clamp(2rem, 6vh, 5rem);
+    container-type: inline-size;
+  }
+
+  h1,
+  p {
+    margin: 0;
+  }
+
+  .heading {
+    grid-area: heading;
+    align-self: end;
+  }
+
+  .course {
+    font-family: var(--font-subtitle);
+    font-size: 3.1cqw;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 2.5cqw 0 0 -0.026em;
+    font-size: 10cqw;
+    line-height: 0.93;
+    letter-spacing: -0.04em;
+    white-space: nowrap;
+  }
+
+  .intro {
+    grid-area: intro;
+    align-self: start;
+    max-width: 31rem;
+    font-size: clamp(1rem, 1.74cqw, 1.2rem);
+    line-height: 1.45;
+    text-wrap: pretty;
+  }
+
+  .downloads {
+    display: grid;
+    justify-items: start;
+    margin-top: clamp(1rem, 3vh, 2rem);
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    color: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    text-underline-offset: 0.25em;
+  }
+
+  a:hover,
+  a:focus-visible {
+    text-decoration-thickness: 2px;
+  }
+
+  .photo {
+    grid-area: photo;
+    align-self: center;
+  }
+
+  .author {
+    font-family: var(--font-title);
+    font-weight: 700;
+    font-size: clamp(1rem, 1.9cqw, 1.375rem);
+    text-align: right;
+    text-transform: uppercase;
+    margin: 0 0 0.8rem;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: 68% center;
+  }
+
+  @media (max-width: 46rem) and (orientation: portrait), (max-width: 34rem) {
+    .page-header {
+      grid-template-columns: 100%;
+      grid-template-areas: 'heading' 'photo' 'intro';
+      padding-block: 1.5rem;
+      row-gap: 1.25rem;
+    }
+
+    .course {
+      font-size: 5.75cqw;
+    }
+
+    h1 {
+      font-size: 19.3cqw;
+      margin-top: 4.5cqw;
+    }
+
+    .photo {
+      display: flex;
+      flex-direction: column-reverse;
+      justify-self: center;
+      width: min(76%, 35svh);
+      gap: 0.4rem;
+    }
+
+    .author {
+      font-size: 0.9rem;
+      margin: 0;
+      text-align: center;
+    }
+
+    .intro {
+      max-width: none;
+    }
+
+    .downloads {
+      margin-top: 0.5rem;
+    }
+  }
+
+  @media (max-height: 43rem) {
+    .page-header {
+      padding-block: 1rem;
+      row-gap: 0.85rem;
+    }
+
+    .intro {
+      font-size: 0.945rem;
+      line-height: 1.33;
+    }
+
+    .downloads {
+      margin-top: 0.4rem;
+    }
+
+    a {
+      min-height: 2.1rem;
+    }
+
+    .photo {
+      max-width: calc(100svh - 5rem);
+      justify-self: center;
+    }
+  }
+
+  @media (max-height: 40rem) and (orientation: portrait) {
+    .photo {
+      width: min(60%, 28svh);
+    }
+  }
+</style>

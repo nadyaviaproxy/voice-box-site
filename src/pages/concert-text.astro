@@ -1,0 +1,107 @@
+---
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IDMT concert reading | Voice Box | Nadezhda Khalid</title>
+  </head>
+  <body>
+    <main aria-label="Spoken text from the Voice Box performance at the IDMT concert">
+      <blockquote cite="https://www.highpitchmagazine.com/issues/issue-01/alex-borkowski-vocal-aesthetics-ai-imaginaries-reconfiguring-smart-interfaces">
+        <p>
+          In every instance, voice is always irreducible to the means of its production, whether by
+          the fleshy apparatus of the lungs and larynx or other mechanical means.
+        </p>
+        <p>
+          [...] Yet voice simultaneously refuses the reduction to meaning, always leaving audible
+          remainders such as timbre, accent, and intonation [...] an “excrement of the signifier.”
+        </p>
+        <p>
+          [...] Voice can, therefore, never quite vanish; it operates in remainders and excesses
+          that unsettle the perception of speech as frictionless communication. As an interface, it
+          is always unworkable.
+        </p>
+        <p>
+          [...] voices are not stable, singular entities, but collectively and constantly formed and
+          reformed in relation to a sociotechnical milieu.<sup>1</sup>
+        </p>
+      </blockquote>
+      <blockquote cite="https://networkcultures.org/_uploads/NN%234_RosaMenkman.pdf#page=12">
+        <p>
+          [...] Find catharsis in disintegration, ruptures and cracks; manipulate, bend and break
+          any medium towards the point where it becomes something new [...]<sup>2</sup>
+        </p>
+      </blockquote>
+      <footer aria-label="Sources">
+        <p>
+          <sup>1</sup> Alex Borkowski,{' '}
+          <a
+            href="https://www.highpitchmagazine.com/issues/issue-01/alex-borkowski-vocal-aesthetics-ai-imaginaries-reconfiguring-smart-interfaces"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Vocal Aesthetics, AI Imaginaries: Reconfiguring Smart Interfaces”
+          </a>
+          , <em>High Pitch Magazine</em>, issue 01 (2024), “Invisible Voices and Speaking Machines”.
+        </p>
+        <p>
+          <sup>2</sup> Rosa Menkman,{' '}
+          <a
+            href="https://networkcultures.org/_uploads/NN%234_RosaMenkman.pdf#page=12"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Glitch Studies Manifesto”
+          </a>
+          , <em>The Glitch Moment(um)</em> (2011), p. 11, point 4.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
+
+<style>
+  body {
+    display: grid;
+    place-items: center;
+    min-height: 100svh;
+    padding: clamp(2rem, 6vw, 5rem) 6vw;
+  }
+  main {
+    width: min(100%, 36em);
+    font-size: clamp(1.05rem, 1.45vw, 1.35rem);
+    line-height: 1.48;
+    text-align: left;
+  }
+  blockquote,
+  p {
+    margin: 0;
+  }
+  blockquote + blockquote,
+  p + p {
+    margin-top: 1.1em;
+  }
+  sup {
+    font-size: 0.68em;
+    line-height: 0;
+    margin-inline: 0.15em;
+  }
+  footer {
+    margin: clamp(2rem, 5vh, 4rem) 0 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: #555;
+    letter-spacing: -0.01em;
+  }
+  footer p + p {
+    margin-top: 0.7em;
+  }
+  a {
+    color: inherit;
+    text-underline-offset: 0.15em;
+  }
+</style>

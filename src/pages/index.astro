@@ -1,0 +1,40 @@
+---
+import '../styles/global.css';
+import Title from '../components/Title.astro';
+import Introduction from '../components/Introduction.astro';
+import ContextConceptAndAims from '../components/ContextConceptAndAims.astro';
+import DesignProcess from '../components/DesignProcess.astro';
+import TechnicalCreativeDetails from '../components/TechnicalCreativeDetails.astro';
+import Reflection from '../components/Reflection.astro';
+import Acknowledgements from '../components/Acknowledgements.astro';
+import ReferencesLinks from '../components/ReferencesLinks.astro';
+import ImageViewer from '../components/ImageViewer.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Voice Box is a digital musical instrument exploring new ways to play with the voice."
+    />
+    <title>Voice Box | Nadezhda Khalid</title>
+  </head>
+  <body>
+    <Title />
+    <main>
+      <Introduction />
+      <ContextConceptAndAims />
+      <DesignProcess />
+      <TechnicalCreativeDetails />
+      <Reflection />
+      <Acknowledgements />
+      <ReferencesLinks />
+    </main>
+    <Footer />
+    <ImageViewer />
+  </body>
+</html>

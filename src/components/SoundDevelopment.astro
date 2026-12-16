@@ -1,0 +1,171 @@
+---
+const views = [
+  {
+    file: 'flucoma',
+    alt: 'The onset and spectral analysis objects in the Voice Box patch.',
+    label: 'FluCoMa',
+    caption: 'I grouped fragments by brightness and noisiness.',
+  },
+  {
+    file: 'pad-blend',
+    alt: 'October presentation screenshot showing a cluster of vocal fragments and the Maximum Pad Blend slider.',
+    label: 'Pad blend',
+    caption: 'In an early prototype, the pad followed the pitch of the vocal fragments.',
+  },
+  {
+    file: 'neural',
+    alt: 'The neural.live~ object loading the GTSinger RAVE model in Max.',
+    label: 'Neural blend',
+    caption: 'Shuoyang Zheng trained the GTSinger model on recordings of other singers.',
+  },
+  {
+    file: 'data-knot',
+    alt: 'The Data Knot granular player in the sample playback patch.',
+    label: 'Data Knot',
+    caption:
+      'In Logic Pro, I made seven samples from earlier vocal recordings, adding bass to some to fill out the ensemble’s lower register.',
+  },
+];
+---
+
+<div class="sound">
+  <div class="stage early-tests">
+    <div>
+      <p>
+        In weeks 1 and 2, I recreated a filter gate in Max. I use this effect to break sustained
+        notes into pulses when I sing live. Shaping the pulses by drawing on a virtual touch panel
+        felt like adjusting an effects plug-in. I kept the gesture but changed what it controlled.
+        Once I’d mapped fragments of my singing by timbre using FluCoMa, I could return to a vowel
+        and tap out a rhythm with it.
+      </p>
+    </div>
+    <a
+      class="gate"
+      href="./images/max/filter-gate.png?v=2"
+      aria-label="Open the full filter gate patch"
+    >
+      <img
+        src="./images/max/filter-gate.png?v=2"
+        width="1528"
+        height="1366"
+        loading="lazy"
+        alt="My first Max patch, with the voice recorder, delay, reverb and a timer switching the sound on and off."
+      />
+    </a>
+  </div>
+  <div class="stage views">
+    {views.map((view) => {
+      const image = `./images/max/${view.file}.png`;
+      return (
+        <figure>
+          <a class="view" href={image} aria-label={`Open the full ${view.label} patch image`}>
+            <img src={image} alt={view.alt} loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>{view.label}</strong> {view.caption}
+          </figcaption>
+        </figure>
+      );
+    })}
+  </div>
+  <figure class="concert" id="concert-controls">
+    <figcaption>
+      <strong>Max presentation mode for the IDMT concert</strong>
+    </figcaption>
+    <a href="./images/max/presentation.png?v=2" aria-label="Open the concert controls at full size">
+      <img
+        src="./images/max/presentation.png?v=2"
+        alt="The 432 Hz patch in Max before recording, with the map on the left and performance controls on the right."
+        width="1066"
+        height="745"
+        loading="lazy"
+      />
+    </a>
+  </figure>
+</div>
+
+<style>
+  .sound {
+    line-height: 1.5;
+  }
+  .views,
+  .concert {
+    max-width: 48rem;
+    margin-inline: auto;
+  }
+  .stage {
+    margin-bottom: 2.75rem;
+  }
+  p,
+  figure {
+    margin: 0;
+  }
+  .views {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1.5rem;
+  }
+  img,
+  a {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  a {
+    cursor: zoom-in;
+  }
+  .early-tests {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 40%;
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+  .gate {
+    max-width: 26rem;
+    justify-self: end;
+  }
+  @media (max-width: 48rem) {
+    .early-tests {
+      grid-template-columns: 1fr;
+    }
+    .gate {
+      justify-self: center;
+    }
+  }
+  .view {
+    aspect-ratio: 5 / 4;
+    background: #f1f1f1;
+  }
+  .view img {
+    height: 100%;
+    object-fit: contain;
+  }
+  .views figcaption {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-top: 0.65rem;
+  }
+  .views strong {
+    display: block;
+    margin-bottom: 0.15rem;
+  }
+  .concert figcaption {
+    margin-bottom: 0.8rem;
+  }
+  @media (max-width: 40rem) {
+    .views {
+      grid-template-columns: 1fr;
+      max-width: 26rem;
+      margin-inline: auto;
+    }
+    .view {
+      aspect-ratio: auto;
+    }
+    .view img {
+      height: auto;
+    }
+    .stage {
+      margin-bottom: 2rem;
+    }
+  }
+</style>
